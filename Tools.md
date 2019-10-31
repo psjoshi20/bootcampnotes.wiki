@@ -2,7 +2,7 @@
 I am one of the the participant of this 13 week Tech Ladies Bootcamp5 2019 (OCT2019-Jan2020).
 TechLadies developing a Donor Database Management Product for REACH community Singapore.
 
-We are going to learn about tools that are used in this bootcamp project.
+Here is a summary about tools that are used in this bootcamp project.
 
 ### Front end Development.
 
