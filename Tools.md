@@ -1,8 +1,14 @@
 ### Welcome to my notes.
+
 We are going to learn about tools that are used in this bootcamp project.
 
-Backend Development
+### Frontend Development
 
+### Backend Development
+**Database Management**- **Postgreasql**
+**PostgreSQL**-> also known as Postgres, is a free and open-source relational database management system emphasizing extensibility and technical standards compliance. It is designed to handle a range of workloads, from single machines to data warehouses or Web services with many concurrent users.
+
+**PgAdmnIII** -> pgAdmin is the most popular and feature rich Open Source administration and development platform for PostgreSQL, the most advanced Open Source database in the world
 
 **Github** -> GitHub is an American company that provides hosting for software development version control using Git.It offers all of the distributed version control and source code management functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
 
