@@ -1,15 +1,21 @@
+npm - 
+node package manager
+npm run restart
+npm install
+
+
 ### To work on docker-
 Docker container contains **Postgresql** as database  and **Adminer** as GUI for postgresql.
 
 _Total 2 demons run on Docker_ 
 
-To start docker - go to terminal and Run following commands-
+To **start docker** - go to terminal and Run following commands-
 
 cd ~/IOT/IOTstack
 docker 
-start -> docker-compose -f docker-compose-postgres.yml up -d
+**start** -> docker-compose -f docker-compose-postgres.yml up -d
 
-shutdown -> docker-compose -f docker-compose-postgres.yml down
+**shutdown** -> docker-compose -f docker-compose-postgres.yml down
 
 ------------
 
