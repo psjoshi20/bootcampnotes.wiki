@@ -8,9 +8,13 @@ To start docker - go to terminal and Run following commands-
 cd ~/IOT/IOTstack
 docker 
 start -> docker-compose -f docker-compose-postgres.yml up -d
+
 shutdown -> docker-compose -f docker-compose-postgres.yml down
 
 ------------
+
+Adminer is a web / Browserbased GUI which used diff database types.
+sart web browser 
 localhost:8080
 system -> PostgreSQL
 derver-> postgres
