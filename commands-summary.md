@@ -13,15 +13,18 @@ shutdown -> docker-compose -f docker-compose-postgres.yml down
 
 ------------
 
-Adminer is a web / Browserbased GUI which used diff database types.
-sart web browser 
+Adminer is a web / Browserbased GUI which uses diff database types.
+
+start web browser 
+
 localhost:8080
+
 system -> PostgreSQL
-derver-> postgres
+server-> postgres
 Username-> postuser
 Username-=postuser
 password=postpassword
-DB=postdbp
+DB=postdb
 
 
 
