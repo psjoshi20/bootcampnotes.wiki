@@ -1,10 +1,12 @@
 ### Welcome to my notes.
+I am one of the the participant of this 13 week Tech Ladies Bootcamp5 2019 (OCT2019-Jan2020).
+TechLadies developing a Donor Database Management Product for REACH community Singapore.
 
 We are going to learn about tools that are used in this bootcamp project.
 
-### Frontend Development
+### Front end Development.
 
-### Backend Development
+### Back end Development.
 **Database Management**- **Postgreasql**
 **PostgreSQL**-> also known as Postgres, is a free and open-source relational database management system emphasizing extensibility and technical standards compliance. It is designed to handle a range of workloads, from single machines to data warehouses or Web services with many concurrent users.
 
