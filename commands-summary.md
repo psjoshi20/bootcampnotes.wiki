@@ -1,3 +1,23 @@
+### To work on docker-
+Docker container contains **Postgresql** as database  and **Adminer** as GUI for postgresql
+_Total 2 demons run on Docker_ 
+to start docker - go to terminal 
+Run following commands-
+cd ~/IOT/IOTstack
+docker 
+start -> docker-compose -f docker-compose-postgres.yml up -d
+shutdown -> docker-compose -f docker-compose-postgres.yml down
+
+------------
+localhost:8080
+system -> PostgreSQL
+derver-> postgres
+Username-> postuser
+Username-=postuser
+password=postpassword
+DB=postdbp
+
+
 
 ## Following config is used as two monitors are being used
 
