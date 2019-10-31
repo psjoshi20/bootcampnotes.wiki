@@ -1,4 +1,8 @@
-### Welcome to my notes about tools are used in this boot camp.
+### Welcome to my notes.
+We are going to learn about tools that are used in this bootcamp project.
+
+Backend Development
+
 
 **Github** -> GitHub is an American company that provides hosting for software development version control using Git.It offers all of the distributed version control and source code management functionality of Git as well as adding its own features. It provides access control and several collaboration features such as bug tracking, feature requests, task management, and wikis for every project.
 
