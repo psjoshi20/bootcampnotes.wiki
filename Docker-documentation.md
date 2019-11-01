@@ -1,6 +1,6 @@
 _This is a log of commands I did to run Docker on Mac under my login_.
 
-### Step 1
+### Step1
 You see command prompt after opening **Terminal** 
 
 Type following command -
@@ -28,6 +28,8 @@ _Container Name -my_node_npm_
 _docker attach_ command gives us a **comand promt**. 
 
 This command prompts indicates that we are in Docker .
+
+### Step2
 
 Now start **npm run start** command to start nodejs .
 
