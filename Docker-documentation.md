@@ -1,26 +1,23 @@
 _This is a log of commands I did to run Docker on Mac under my login_.
 
-
 ### Step 1
 You see command prompt after opening **Terminal** 
 
 Type following command -
 
-Shrikant-iMac:~ psjoshi20$ _docker image_
+**Shrikant-iMac**:~ psjoshi20$ _docker image_
 
+**Shrikant-iMac**:~ _psjoshi20$ docker ps_ -- This command gives list of running containers
 
+The following output will be displayed on screen 
 
+_CONTAINER ID ->1959601f7b18_
 
+_IMAGE  NAMES mynodenpm_
 
-Shrikant-iMac:~ psjoshi20$ docker ps
+_PORTS  0.0.0.0:3000->3000/tcp_
 
-CONTAINER ID ->1959601f7b18
-
-IMAGE  NAMES mynodenpm
-
-PORTS  0.0.0.0:3000->3000/tcp
-
-Container Name -my_node_npm
+_Container Name -my_node_npm_
 
    
 
