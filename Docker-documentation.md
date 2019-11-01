@@ -29,9 +29,12 @@ _docker attach_ command gives us a **comand promt**.
 
 This command prompts indicates that we are in Docker .
 
-### Step2
+### Step3
 
 Now start **npm run start** command to start nodejs .
 
 
 **root@1959601f7b18:/home/psjoshi20**# _npm run start_
+
+### step3
+root@1959601f7b18:/home/psjoshi20/react1/ptech1
