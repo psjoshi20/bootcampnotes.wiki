@@ -21,8 +21,13 @@ _Container Name -my_node_npm_
 
    
 
-Shrikant-iMac:~ psjoshi20$ docker restart my_node_npm
+**Shrikant-iMac:~ psjoshi20**$ **docker restart my_node_npm**
 
-Shrikant-iMac:~ psjoshi20$ docker attach my_node_npm
+**Shrikant-iMac:~ psjoshi20**$ **docker attach my_node_npm**
 
-root@1959601f7b18:/home/psjoshi20# npm run start
+_docker attach_ command gives us a **comand promt**. 
+
+This command prompts indicates that we are in Docker .
+
+
+**root@1959601f7b18:/home/psjoshi20**# npm run start
