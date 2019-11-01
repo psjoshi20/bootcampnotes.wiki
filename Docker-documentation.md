@@ -14,8 +14,15 @@ Shrikant-iMac:~ psjoshi20$ _docker image_
 
 Shrikant-iMac:~ psjoshi20$ docker ps
 
-CONTAINER ID        IMAGE               COMMAND             CREATED             STATUS              PORTS                    NAMES
-1959601f7b18        mynodenpm           "bash"              5 weeks ago         Up 10 minutes       0.0.0.0:3000->3000/tcp   my_node_npm
+CONTAINER ID ->1959601f7b18
+
+IMAGE  NAMES mynodenpm
+
+PORTS  0.0.0.0:3000->3000/tcp
+
+Container Name -my_node_npm
+
+   
 
 Shrikant-iMac:~ psjoshi20$ docker restart my_node_npm
 
