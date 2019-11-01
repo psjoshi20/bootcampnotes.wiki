@@ -34,7 +34,7 @@ go to the directory **ptech1** by following path
 
 r**oot@1959601f7b18:/home/psjoshi20/react1/ptech1
 
-###step3
+### step3
 
 Now start **npm run start** command to start nodejs .
 
