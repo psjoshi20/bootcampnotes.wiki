@@ -1,4 +1,4 @@
-### codes to refer ### 
+`codes to refer ``
 Create a new js file in src/usingDB/controllers/ and name it Helper.js, add the following code to the file.
 / src/usingDB/controllers/Helper.js
 import bcrypt from 'bcrypt';
